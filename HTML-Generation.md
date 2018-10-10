@@ -33,3 +33,4 @@ would be translated to
 Note the following:
 * Contents of an element can be declared as positional arguments or as a list in the keyword `contents`.
 * The keyword `cls` translates into the HTML property `class`. Python's syntax does not allow using the keyword `class` in this context.
+* Contents of an element can be any object that can be turned into a string.
