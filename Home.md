@@ -1,2 +1,1 @@
-Welcome to the OpenContest wiki!
-OpenContest is an open-source programming contest management system designed to support small contests.
+Welcome to the OpenContest wiki! OpenContest is an open-source programming contest management system designed to support small to medium programming contests.
