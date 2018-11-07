@@ -21,7 +21,7 @@ OpenContest currently supports submissions in the following languages:
 * Java
 * Python2
 * Python3
-* Perl
+* Ruby
 * VB.NET
 
 There are thousands of languages that could be added, but I propose that the following languages would be most useful to add:
