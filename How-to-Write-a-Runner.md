@@ -43,7 +43,7 @@ for i in range(n):
     print(i)
 ```
 * `src/main/serve/languages.json` This file contains a list of languages with the following details:
-  - *code*: The code name of the language, as used in the Docker tag open-contest-[code]-runner
+  - *code*: The code name of the language, as used in the Docker tag `open-contest-[code]-runner`
   - *name*: The display name of the language, such as `Visual Basic`
   - *example*: The file name of the example code file
   - *aceName*: The name of the Ace editor for this language as shown in [Ace's language list](https://github.com/ajaxorg/ace/tree/master/lib/ace/mode)
