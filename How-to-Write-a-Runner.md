@@ -36,7 +36,7 @@ The runner should print output to stdout depending on the results of the run. Th
 
 # How to Include the Runner in OpenContest
 For the runner to be included correctly in OpenContest, you must edit the list of supported languages in multiple places:
-* `src/main/serve/examples/` Each supported language must have an example code file that takes as input an integer  `n` and prints all the integers from 0 to `n`. Below is a Python 3 example:
+* `src/main/serve/examples/` Each supported language must have an example code file that takes as input an integer  `n` and prints all the integers from 0 to `n`. The purpose of this example is to show end users how to do input, output, and basic looping in the chosen language. Below is a Python 3 example:
 ```python3
 n = int(input())
 for i in range(n):
