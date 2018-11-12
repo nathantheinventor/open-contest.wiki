@@ -40,8 +40,8 @@ This guide assumes that you have chosen the language for which you want to write
 
 3. Edit `src/runners/[code_name]/Dockerfile` to install the compiler for your language. Preferably, use apt-get to install the compiler.
 4. In `src/runners/[code_name]/main.py`, edit the following lines:
-  - Edit line 14 to compile the code file in your language. If your language is interpreted, use a compile flag to check syntax if available, such as Python's pycompile module or Ruby's `-c` flag.
-  - Edit line 20 to run the compiled binary for your language.
+    - Edit line 14 to compile the code file in your language. If your language is interpreted, use a compile flag to check syntax if available, such as Python's pycompile module or Ruby's `-c` flag.
+    - Edit line 20 to run the compiled binary for your language.
 5. Edit `src/runners/build.sh` to build your runner.
 6. Build your runner, integrate it with OpenContest (see below), and test it.
 
