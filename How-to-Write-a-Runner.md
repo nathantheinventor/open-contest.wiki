@@ -36,7 +36,7 @@ This guide assumes that you have chosen the language for which you want to write
 1. Chose a code name for your language. This name should be all alphanumeric characters and should be easily identifiable as your language. For example, C# has code name `cs`.
 2. Copy the folder for an existing runner in `src/runners/`. For example, copy the folder `src/runners/ruby` into `src/runners/[code_name]`.
 
-**Note**: Do not copy either of the Python folders since their Dockerfiles cannot be easily adapted for other languages.
+    **Note**: Do not copy either of the Python folders since their Dockerfiles cannot be easily adapted for other languages.
 
 3. Edit `src/runners/[code_name]/Dockerfile` to install the compiler for your language. Preferably, use apt-get to install the compiler.
 4. In `src/runners/[code_name]/main.py`, edit the following lines:
