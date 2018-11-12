@@ -11,4 +11,4 @@ The OpenContest server is composed of two parts:
 * **API Server**: All dynamic data is submitted through AJAX to the API server. The API Server is also written in Python. You can learn more under [API Server]().
 
 # Runners
-Each language has a dedicated runner to compile and test code in that language. You can learn more under [How to Write a Runner]().
+Each language has a dedicated runner to compile and test code in that language. You can learn more under [How to Write a Runner](https://github.com/nathantheinventor/open-contest/wiki/How-to-Write-a-Runner).
