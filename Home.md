@@ -1,4 +1,4 @@
-Welcome to the OpenContest wiki! OpenContest is an open-source programming contest management system designed to support small to medium programming contests.
+Welcome to the OpenContest wiki! OpenContest is an open-source programming contest management system designed to support small to medium programming contests. The purpose of this wiki is to explain to potential contributors the inner workings of OpenContest so that they can contribute more effectively.
 
 # Key Terms
 * **Container/Image**: A Docker container is a virtual machine running without the overhead of traditional hypervisor technology. You can find out more about Docker containers from [Docker](https://www.docker.com/resources/what-container).
