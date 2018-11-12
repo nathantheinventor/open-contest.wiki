@@ -34,8 +34,10 @@ The runner should print output to stdout depending on the results of the run. Th
 # How to Write the Runner Itself
 This guide assumes that you have chosen the language for which you want to write a runner and that you know how to compile and run code in that language. After determining the steps for installing the compiler in Ubuntu, compiling the code, and running the compiled code, complete the following steps to create the runner:
 1. Chose a code name for your language. This name should be all alphanumeric characters and should be easily identifiable as your language. For example, C# has code name `cs`.
-2. Copy the folder for an existing runner in `src/runners/`. For example, copy the folder `src/runners/ruby` into `src/runners/[code_name]`.  
-**Note**: Do not copy either of the Python folders since their Dockerfiles cannot be easily adapted for other languages.  
+2. Copy the folder for an existing runner in `src/runners/`. For example, copy the folder `src/runners/ruby` into `src/runners/[code_name]`.
+
+**Note**: Do not copy either of the Python folders since their Dockerfiles cannot be easily adapted for other languages.
+
 3. Edit `src/runners/[code_name]/Dockerfile` to install the compiler for your language. Preferably, use apt-get to install the compiler.
 4. In `src/runners/[code_name]/main.py`, edit the following lines:
   - Edit line 14 to compile the code file in your language. If your language is interpreted, use a compile flag to check syntax if available, such as Python's pycompile module or Ruby's `-c` flag.
