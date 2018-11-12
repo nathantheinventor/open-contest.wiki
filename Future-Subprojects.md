@@ -25,6 +25,7 @@ OpenContest currently supports submissions in the following languages:
 * VB.NET
 
 There are thousands of languages that could be added, but I propose that the following languages would be most useful to add:
+* PyPy 2 and 3
 * Javascript
 * Kotlin
 * Go
@@ -32,7 +33,7 @@ There are thousands of languages that could be added, but I propose that the fol
 * Rust
 * Julia
 
-You can find more information about [creating runners]().
+You can find more information about [creating runners](https://github.com/nathantheinventor/open-contest/wiki/How-to-Write-a-Runner).
 
 ## Table-Driving Runners
 All the runners are basically identical, but they have different commands for compiling code and running the code. It seems logical to create a list of these commands and use one script that chooses its commands based on which language is being run.
