@@ -1,13 +1,14 @@
-All web pages in OpenContest are static HTML files. These files are generated when the data behind them changes, rather than when the user requests the page as in a traditional server app. This approach has advantages and disadvantages, but it's key benefit is that web pages do not need to be generated when the user requests the page, potentially reducing load time.
+# Introduction
+All web pages in OpenContest are static HTML files. These files are generated when the data behind them changes, rather than when the user requests the page as in a traditional server app. This approach has advantages and disadvantages, but its key benefit is that web pages do not need to be generated when the user requests the page, potentially reducing load time.
 
 # Basic Usage
-The HTML generation uses the code in the `src/main/generator/` folder. The HTML generation uses a new library for generating HTML from Python code defined in `src/main/generator/lib/htmllib.py`. This library allows meta-programming of HTML in Python, formatting Python code similarly to HTML. For example, to produce the HTML code
+The HTML generation uses the code in the `src/main/generator/` folder. The HTML generation uses a custom library for generating HTML from Python code defined in `src/main/generator/lib/htmllib.py`. This library allows meta-programming of HTML in Python, formatting Python code similarly to HTML. For example, to produce the HTML code
 ```html
 <div>
     <span style="color: green;">Hello</span>
 </div>
 ```  
-You would write the code
+you would write the code
 ```python3
 h.div(
     h.span("Hello", style="color: green;")
@@ -33,7 +34,7 @@ In this library, the contents of an element are denoted by positional arguments,
     <span style="color: green;">Hello</span>
 </div>
 ```  
-You would have to write the code
+you would have to write the code
 ```python3
 h.div(
     h.span("Hello", style="color: green;"),
@@ -49,12 +50,20 @@ h.div(id="my-id", contents=[
 ```
 
 # Class Keyword
-The word `class` is a keyword in Python, so you cannot use it as an attribute name. Instead, the library allows you to use `cls` as the attribute name and this is translated into `class`.
+The word `class` is a keyword in Python, so you cannot use it as an attribute name. Instead, the library allows you to use `cls` as the attribute name and this is translated into `class`. Thus to create the HTML
+```html
+<div class="my-class"></div>
+```
+
+you would write the code
+```python3
+div(cls="my-class")
+```
 
 # Contents
 The contents of an element do not need to be HTML elements from this library. For example, in the span example above, the content of the span is a string. The contents of an element can be any object, and it will be evaluated using the `str()` function.
 
-This allows for greater modularity, since you can write HTML for different pieces of a page and pass them as the contents of an HTML element. This library encourages modularity with the class `UIElement`. Subclasses of `UIElement` need merely to define a constructor that returns some HTML. For example, you could create the class
+This approach allows for greater modularity, since you can write HTML for different pieces of a page and pass them as the contents of an HTML element. The library includes the class `UIElement`, subclasses of which need merely to define a constructor that returns some HTML. For example, you could create the class
 ```python3
 class Row(UIElement):
     def __init__(self, x, y, z):
@@ -64,7 +73,7 @@ class Row(UIElement):
             td(z)
         )
 ```
-And then use it
+and then use it in the code
 ```python3
 table(
     Row(1, 2, 3),
