@@ -11,7 +11,7 @@ A runner in OpenContest is a simple Docker image that compiles and runs code sub
 
 The runner will also be passed the following arguments:
 * *num_tests* The number of test cases to run. This will match the number of input files.
-* *time_limit* The time limit in seconds. The runner should print the string `TLE` and exit if compiling and running the takes longer than this time limit.
+* *time_limit* The time limit in seconds. The runner should print the string `TLE` and exit if compiling and running the code takes longer than this time limit.
 
 The runner creates output files in the `/source/out/` folder, with the following names:
 ```
