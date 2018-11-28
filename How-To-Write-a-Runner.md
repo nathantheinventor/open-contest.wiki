@@ -32,7 +32,7 @@ The runner should print output to stdout depending on the results of the run. Th
 * `TLE` The run did not complete within the time limit
 * `compile_error` Compilation (or its equivalent) failed
 
-**Note:** for a runner to work correctly in OpenContest, it must run a language supported by the Ace code editor. Check for the language under [Ace's supported languages](https://github.com/ajaxorg/ace/tree/master/lib/ace/mode).
+**Note:** For a runner to work correctly in OpenContest, it must run a language supported by the Ace code editor. Check for the language under [Ace's supported languages](https://github.com/ajaxorg/ace/tree/master/lib/ace/mode).
 
 # How To Write the Runner Itself
 This guide assumes that you have chosen the language for which you want to write a runner and that you know how to compile and run code in that language. After determining the steps for installing the compiler in Ubuntu, compiling the code, and running the compiled code, complete the following steps to create the runner:
