@@ -31,7 +31,7 @@ The runner should print output to stdout depending on the results of the run. Th
 
 **Note:** for a runner to work correctly in OpenContest, it must run a language supported by the Ace code editor. Check for the language under [Ace's supported languages](https://github.com/ajaxorg/ace/tree/master/lib/ace/mode).
 
-# How to Write the Runner Itself
+# How To Write the Runner Itself
 This guide assumes that you have chosen the language for which you want to write a runner and that you know how to compile and run code in that language. After determining the steps for installing the compiler in Ubuntu, compiling the code, and running the compiled code, complete the following steps to create the runner:
 1. Chose a code name for your language. This name should be all alphanumeric characters and should be easily identifiable as your language. For example, C# has code name `cs`.
 2. Copy the folder for an existing runner in `src/runners/`. For example, copy the folder `src/runners/ruby` into `src/runners/[code_name]`.
@@ -45,7 +45,7 @@ This guide assumes that you have chosen the language for which you want to write
 5. Edit `src/runners/build.sh` to build your runner.
 6. Build your runner, integrate it with OpenContest (see below), and test it.
 
-# How to Include the Runner in OpenContest
+# How To Include the Runner in OpenContest
 For the runner to be included correctly in OpenContest, you must edit the list of supported languages in multiple places:
 * `src/main/serve/examples/` Each supported language must have an example code file that takes as input an integer  `n` and prints all the integers from 0 to `n`. The purpose of this example is to show end users how to do input, output, and basic looping in the chosen language. Below is a Python 3 example:
 ```python3
