@@ -20,8 +20,7 @@ The runner creates output files in the `/source/out/` folder, with the following
     compile_error.txt   # Compiler output to stderr
     out0.txt            # stdout output for the 0th test case
     err0.txt            # stderr output for the 0th test case
-    result0.txt         # result string for the 0th test case. 
-                        # Can be "ok" or "runtime_error"
+    result0.txt         # result string for the 0th test case. Can be "ok" or "runtime_error"
     out1.txt
     ...
 ```
