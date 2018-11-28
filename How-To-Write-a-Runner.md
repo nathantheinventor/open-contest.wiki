@@ -22,6 +22,8 @@ The runner creates output files in the `/source/out/` folder, with the following
     err0.txt            # stderr output for the 0th test case
     result0.txt         # result string for the 0th test case. Can be "ok" or "runtime_error"
     out1.txt
+    err1.txt
+    result1.txt
     ...
 ```
 
