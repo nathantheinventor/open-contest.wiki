@@ -18,9 +18,9 @@ The runner creates output files in the `/source/out/` folder, with the following
 /source/out/
     compile_out.txt     # Compiler output to stdout
     compile_error.txt   # Compiler output to stderr
-    out0.txt            # stdout output for the 0th test case
-    err0.txt            # stderr output for the 0th test case
-    result0.txt         # result string for the 0th test case. Can be "ok" or "runtime_error"
+    out0.txt            # Submission output to stdout for the 0th test case
+    err0.txt            # Submission output to stderr for the 0th test case
+    result0.txt         # Result string for the 0th test case. Can be "ok" or "runtime_error"
     out1.txt
     err1.txt
     result1.txt
