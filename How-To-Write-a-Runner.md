@@ -15,13 +15,15 @@ The runner will also be passed the following arguments:
 
 The runner creates output files in the `/source/out/` folder, with the following names:
 ```
-compile_out.txt     # Compiler output to stdout
-compile_error.txt   # Compiler output to stderr
-out0.txt            # stdout output for the 0th test case
-err0.txt            # stderr output for the 0th test case
-result0.txt         # result string for the 0th test case. Can be "ok" or "runtime_error"
-out1.txt
-...
+/source/out/
+    compile_out.txt     # Compiler output to stdout
+    compile_error.txt   # Compiler output to stderr
+    out0.txt            # stdout output for the 0th test case
+    err0.txt            # stderr output for the 0th test case
+    result0.txt         # result string for the 0th test case. 
+                        # Can be "ok" or "runtime_error"
+    out1.txt
+    ...
 ```
 
 The runner should print output to stdout depending on the results of the run. This can be
