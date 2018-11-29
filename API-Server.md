@@ -1,8 +1,43 @@
 # Introduction
 All dynamic data on OpenContest is sent through AJAX to the API Server. The API server code is located in `src/main/web/`.
 
-# How To Write an API
+# How To Write an API Endpoint
+First, import the `register` library:
+```python3
+from code.util import register
+```
 
+Second, write the API function. This function must take the following three parameters:
+* `params`: dict object of the POST request parameters
+* `setHeader`: function to set a response header
+* `user`: object describing the current user
+
+For example, you could write the function
+```python3
+def apiFunc(params, setHeader, user):
+    data = params["data"]
+    return "ok"
+```
+
+The return value of this function will be used based on its type. The return value should have one of the following types:
+* `str` The string will be passed straight to the requester.
+* `dict` or `list` The object will be converted to JSON before being passed to the requester.
+* `int` This integer will be used as the return code.
+
+Finally, you must register your API endpoint with the following method:
+```python3
+register.[method]([url], [authorization], [function])
+```
+These parameters have the following values:
+* `method` The HTTP method for this endpoint. Either "get" or "post"
+* `url` The URL for this endpoint
+* `authorization` The type of user who can call this endpoint. Either "any", "loggedin", or "admin"
+* `function` The function to call when the user requests this endpoint
+
+For example, you could create an endpoint
+```python3
+register.post("/apiMethod", "loggedin", apiFunc)
+```
 
 # List of Existing APIs
 URL | Description | Parameters | Authorization
