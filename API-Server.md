@@ -39,7 +39,7 @@ For example, you could create an endpoint
 register.post("/apiMethod", "loggedin", apiFunc)
 ```
 
-# List of Existing APIs
+# List of Existing API Endpoints
 URL | Description | Parameters | Authorization
 --- | --- | --- | ---
 `/login` | Log the user in or reject for bad password | username: string,<br> password: string | Any
