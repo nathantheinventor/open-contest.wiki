@@ -1,7 +1,7 @@
 # Introduction
 All dynamic data on OpenContest is sent through AJAX to the API Server. The API server code is located in `src/main/web/`.
 
-# How To Write an API Endpoint
+# How To Create an API Endpoint
 First, import the `register` library:
 ```python3
 from code.util import register
